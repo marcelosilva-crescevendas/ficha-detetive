@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- Diz ao navegador que este documento usa HTML5 -->
+
+<html lang="pt-br">
+<!-- Define o idioma da página como português do Brasil -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Permite usar acentos e caracteres especiais corretamente -->
+
+    <title>Ficha Detetive</title>
+    <!-- Título que aparece na aba do navegador -->
+    
+    <link rel="stylesheet" href="estilos.css">
+    <!-- Importa o arquivo CSS responsável pelo visual da página -->
+
+</head>
+
+<body>
+<!-- Corpo da página (tudo que aparece para o usuário) -->
+
+    <div class="container">
+    <!-- Container principal que envolve todo o conteúdo -->
+
+        <h2>DETETIVE</h2>
+        <!-- Título principal -->
+
+                <div class="secao">
+        <!-- Seção dos suspeitos -->
+
+            <h3>SUSPEITOS</h3>
+            <!-- Cada div .linha representa um item -->
+            <!-- data-item guarda o nome que o JS vai ler -->
+
+            <div class="linha" data-item="Sargento Bigode"></div>
+            <div class="linha" data-item="Florista Dona Branca"></div>
+            <div class="linha" data-item="Chef de cozinha"></div>
+            <div class="linha" data-item="Mordomo James"></div>
+            <div class="linha" data-item="Médica Dona Violeta"></div>
+            <div class="linha" data-item="Dançarina Sra. Rosa"></div>
+            <div class="linha" data-item="Coveiro Sérgio Soturno"></div>
+            <div class="linha" data-item="Advogado Sr. Marinho"></div>
+        </div>
+
+        <div class="secao">
+        <!-- Seção das armas -->
+
+            <h3>ARMAS</h3>
+            <div class="linha" data-item="Espingarda"></div>
+            <div class="linha" data-item="Pá"></div>
+            <div class="linha" data-item="Pé de cabra"></div>
+            <div class="linha" data-item="Tesoura"></div>
+            <div class="linha" data-item="Arma química"></div>
+            <div class="linha" data-item="Veneno"></div>
+            <div class="linha" data-item="Soco inglês"></div>
+            <div class="linha" data-item="Faca"></div>
+        </div>
+
+        <div class="secao">
+        <!-- Seção dos locais -->
+
+            <h3>LOCAIS</h3>
+            <div class="linha" data-item="Prefeitura"></div>
+            <div class="linha" data-item="Restaurante"></div>
+            <div class="linha" data-item="Floricultura"></div>
+            <div class="linha" data-item="Boate"></div>
+            <div class="linha" data-item="Hospital"></div>
+            <div class="linha" data-item="Mansão"></div>
+            <div class="linha" data-item="Cemitério"></div>
+            <div class="linha" data-item="Praça"></div>
+            <div class="linha" data-item="Hotel"></div>
+            <div class="linha" data-item="Banco"></div>
+            <div class="linha" data-item="Estação de trem"></div>
+        </div>
+    </div>
+
+<script src="funções.js"></script>
+<!-- Importa o JavaScript -->
+<!-- Fica no final para garantir que o HTML já foi carregado -->
+
+</body>
+</html>
